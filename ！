@@ -1,0 +1,4 @@
+source /home/ntlab/liulei/can/cann/set_env.sh
+source /home/mpich/set_env.sh
+export CMAKE_PREFIX_PATH="$HOME/.local/lib64/cmake:$CMAKE_PREFIX_PATH"
+source /home/ntlab/wanying/set_env_git_260417.sh

@@ -17,6 +17,9 @@ constexpr uint16_t BIAS_ALIGN = 64;
 template <typename T>
 AICORE constexpr inline T CeilAlign(T num_1, T num_2)
 {
+    // 向上对齐函数：将 num_1 按 num_2 向上补齐为 num_2 的倍数
+    // 例如 CeilAlign(33, 16) = 48，CeilAlign(64, 32) = 64
+    // 常用于内存分配、shape/block 对齐等场景，提升硬件访问效率
     if (num_2 == 0) {
         return 0;
     }
